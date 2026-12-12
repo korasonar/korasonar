@@ -20,6 +20,7 @@ Hands-on, end-to-end execution: from raw ingestion and data quality gates to sch
 
 ### Featured Production Systems
 
+* **`autonomous-macro-ai-agent`** — Multi-source AI orchestrator synthesizing live macro liquidity, LLM extraction telemetry, and RAG audits with cross-source numerical grounding verification.
 * **`llm-structured-eval-pipeline`** — Automated benchmark and live RSS financial extraction pipeline auditing JSON compliance and numerical hallucination rates via GitHub Actions.
 * **`rag-financial-docs-auditor`** — Grounded retrieval-augmented evaluation framework enforcing source-level citations and `INSUFFICIENT_EVIDENCE` abstention on unanswerable queries.
 * **`macro-liquidity-etl-warehouse`** — Automated Federal Reserve macroeconomic ETL (`DFF`, `DXY`, `WALCL`) into BigQuery Medallion SQL models with strict data quality assertions.
