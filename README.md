@@ -1,13 +1,14 @@
 # David Alejandro Bustamante (`korasonar`)
 
-**Data Analyst & AI Operations Engineer** · Necochea / Quequén, Buenos Aires, Argentina
+**Data Analyst** · Necochea / Quequén, Buenos Aires, Argentina
 
-I design and deploy autonomous **Document AI**, **deterministic LLM evaluation**, **grounded RAG auditing**, and **quantitative ETL/SQL pipelines** running in production on **Python 3.11+ (stdlib)**, **BigQuery SQL**, **Gemini 2.5 Flash API**, and **GitHub Actions**.
+Public labs, not client systems.
 
-- **Live Quantitative & AI Ops Terminal:** [korasonar.github.io](https://korasonar.github.io) *(Live BTC Spot, Macro Briefing & 7/7 CI/CD Observability Matrix)*
-- **Enterprise 3-Way Procurement Audit App:** [korasonar.github.io/auditor.html](https://korasonar.github.io/auditor.html) *(Decoupled Accounts Payable Reconciliation Engine)*
-- **Interactive Macro Backtest (Tableau Public):** [BTC Macro Cycles & Drawdown Backtest (2014–2026)](https://public.tableau.com/views/BTCMacroCyclesDrawdownBacktest2014-2026/Dashboard1)
-- **LinkedIn:** [linkedin.com/in/davidbustamante-ar](https://www.linkedin.com/in/davidbustamante-ar/) · **Contact:** `davidbustamante39@gmail.com`
+Python and SQL check the model: schema, citations, and arithmetic. The LLM only structures messy text, and only when an API key is present. The procurement demo in the browser does not call a model.
+
+- **Procurement lab (no model in the browser):** [korasonar.github.io/auditor.html](https://korasonar.github.io/auditor.html)
+- **Other labs:** [korasonar.github.io](https://korasonar.github.io)
+- **LinkedIn:** [linkedin.com/in/davidbustamante-ar](https://www.linkedin.com/in/davidbustamante-ar/)
 
 ---
 
