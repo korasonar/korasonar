@@ -14,7 +14,7 @@ I design and deploy autonomous **Document AI**, **deterministic LLM evaluation**
 ## System Architecture & Deterministic Guardrails
 
 ```mermaid
-flowchart LR
+flowchart TD
     subgraph Ingestion["1. Data & Document Ingestion"]
         A1["Macro APIs (DFF, DXY, WALCL)"]
         A2["Financial Docs & News Feeds"]
